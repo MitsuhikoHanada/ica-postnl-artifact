@@ -1,0 +1,7 @@
+"dissimilarity","obs1","rotation1","obs2","rotation2","Dl"
+"Dl","nontransformed","varimax","nontransformed","InfomaxPlatykurtic","0.0260788413587874"
+"Dl","gaussianized","varimax","gaussianized","InfomaxPlatykurtic","0.0324784180675446"
+"Dl","nontransformed","varimax","gaussianized","varimax","0.00420249450608245"
+"Dl","nontransformed","InfomaxPlatykurtic","gaussianized","InfomaxPlatykurtic","0.0368575175534345"
+"Dl","nontransformed","InfomaxPlatykurtic","gaussianized","varimax","0.0368575175534345"
+"Dl","nontransformed","varimax","gaussianized","InfomaxPlatykurtic","0.0300001167159564"

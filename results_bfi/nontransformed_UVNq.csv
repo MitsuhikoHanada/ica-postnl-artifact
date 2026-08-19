@@ -1,0 +1,6 @@
+"","Test","Variable","Statistic","p.value","Normality"
+"1","Anderson-Darling","V1",22.111,"<0.001","✗ Not normal"
+"2","Anderson-Darling","V2",24.705,"<0.001","✗ Not normal"
+"3","Anderson-Darling","V3",18.132,"<0.001","✗ Not normal"
+"4","Anderson-Darling","V4",1.225,"0.003","✗ Not normal"
+"5","Anderson-Darling","V5",13.499,"<0.001","✗ Not normal"

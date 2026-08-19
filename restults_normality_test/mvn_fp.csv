@@ -1,0 +1,11 @@
+"betaf","pnl","nsg"
+1,"gaussianized",1
+1.4142135623731,"gaussianized",0.264
+2,"gaussianized",0
+2.82842712474619,"gaussianized",0.114
+4,"gaussianized",0.939
+1,"non-transformed",1
+1.4142135623731,"non-transformed",0.999
+2,"non-transformed",0.046
+2.82842712474619,"non-transformed",0.958
+4,"non-transformed",1
